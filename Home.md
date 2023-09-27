@@ -10,3 +10,6 @@ En el día de hoy  hemos aprendido acerca de la implementación de articulaciome
 
 Respecto al proyecto, todavía seguimos buscando fijar el tema. 
 
+# Laboratorio 3
+## Miércoles 25 de septiembre
+
