@@ -12,4 +12,5 @@ Respecto al proyecto, todavía seguimos buscando fijar el tema.
 
 # Laboratorio 3
 ## Miércoles 25 de septiembre
+En el día de hoy hemos aprendido a usar Inkspace y he realizado los retos que nos dejó copmo tarea.
 
