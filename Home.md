@@ -10,10 +10,6 @@ En el día de hoy  hemos aprendido acerca de la implementación de articulaciome
 
 Respecto al proyecto, todavía seguimos buscando fijar el tema. 
 
-# Laboratorio 3
-## Miércoles 25 de septiembre
+# Laboratorio 2 - bis
+## Miércoles 25 de septiembre y lunes 2 de octubre
 En el día de hoy hemos aprendido a usar Inkspace y he realizado los retos que nos dejó copmo tarea.
-
-# Sesión 3 Teoría
-## Lunes 2 de octubre
-En el día de hoy 
