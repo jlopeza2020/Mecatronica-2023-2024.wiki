@@ -6,7 +6,7 @@ En el día de hoy hemos visto cómo empezar a hacer una wiki y cómo hacerla usa
 
 # Sesión 2 Teoría
 ## Lunes 25 de septiembre
-En el día de hoy  hemos aprendido acerca de la implementación de articulaciomes lineales y de rotación, tanto activas como pasivaa. También, hemos conocido la terminología y sus aplicaciones: tornillos, topes, ...
+En el día de hoy  hemos aprendido acerca de la implementación de articulaciomes lineales y de rotación, tanto activas como pasiva. También, hemos conocido la terminología y sus aplicaciones: tornillos, topes, ...
 
 Respecto al proyecto, todavía seguimos buscando fijar el tema. 
 
