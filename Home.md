@@ -13,3 +13,13 @@ Respecto al proyecto, todavía seguimos buscando fijar el tema.
 # Laboratorio 2 - bis
 ## Miércoles 25 de septiembre y lunes 2 de octubre
 En el día de hoy hemos aprendido a usar Inkspace y he realizado los retos que nos dejó copmo tarea.
+
+# Laboratorio 3 
+## Miércoles 4 de octubre 
+En el día de hoy hemos aprendido la relación entre svg y el diseño 3D
+## Lunes 9 de octubre 
+Hemos realizado la sesión completa de Laboratorio 3 y hemos aprendido operaciones geométricas con distintas figuras geométricas.
+
+# Laboratorio 4
+## Lunes 9 de octubre 
+Hemos aprendido a dibujar en svg y a importarlo en Freecad para su poterior manipulación.
