@@ -23,3 +23,8 @@ Hemos realizado la sesión completa de Laboratorio 3 y hemos aprendido operacion
 # Laboratorio 4
 ## Lunes 9 de octubre 
 Hemos aprendido a dibujar en svg y a importarlo en Freecad para su poterior manipulación.
+
+
+# Sesión teoría 3
+## Miércoles 11 y lunes 16 de octubre 
+Hemos aprendido acerca de estructuras mecánicas más complejas y sus conversiones con inkspace y freecad. 
