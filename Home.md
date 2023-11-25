@@ -27,4 +27,21 @@ Hemos aprendido a dibujar en svg y a importarlo en Freecad para su poterior mani
 
 # Sesión teoría 3
 ## Miércoles 11 y lunes 16 de octubre 
-Hemos aprendido acerca de estructuras mecánicas más complejas y sus conversiones con inkspace y freecad. 
+Hemos aprendido acerca de estructuras mecánicas más complejas y sus conversiones con inkspace y freecad.
+
+# Sesión teoría 4
+## Miércoles 18 de octubre
+
+
+# Laboratorio 5 
+## Lunes 23 de octubre
+
+
+# Laboratorio 6
+## Miércoles 25 de octubre y Lunes 6 de noviembre
+
+# Laboratorio puro 
+## Lunes 30 de octubre
+Hemos tenido la clase completa para poder avanzar con el proyecto que tenemos que entregar a finales de diciembre. Puedes ver todo el avance en la [!wiki](https://github.com/Fasero11/Mecatronica-Proyecto/wiki) del proyecto.
+
+ 
