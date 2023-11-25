@@ -1,5 +1,6 @@
 Bienvenido a mi wiki de la asignatura de Mecatrónica 2023-2024
 
+En el apartado de code podrás encontrar algunos retos de las sesiones impartidas. 
 # Laboratorio 2
 ## Miércoles 20 de septiembre
 En el día de hoy hemos visto cómo empezar a hacer una wiki y cómo hacerla usando markdown.
@@ -31,7 +32,7 @@ Hemos aprendido acerca de estructuras mecánicas más complejas y sus conversion
 
 # Sesión teoría 4
 ## Miércoles 18 de octubre
-
+Hemos aprendido acerca de estructuras mecánicas más complejas que en las sesiones anteriores.  
 
 # Laboratorio 5 
 ## Lunes 23 de octubre
