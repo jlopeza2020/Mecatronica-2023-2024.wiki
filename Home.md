@@ -44,4 +44,13 @@ Hemos aprendido acerca de estructuras mecánicas más complejas y sus conversion
 ## Lunes 30 de octubre
 Hemos tenido la clase completa para poder avanzar con el proyecto que tenemos que entregar a finales de diciembre. Puedes ver todo el avance en la [wiki](https://github.com/Fasero11/Mecatronica-Proyecto/wiki) del proyecto.
 
+# Laboratorio 7
+## Miércoles 8 de noviembre 
+
+
+# Sesiones con el profesor Juan Sebastián Cely
+## Lunes 13 de noviembre, Miercoles 15 de noviembre, Lunes 20 de noviembre y Lunes 27 de noviembre
+En esta ocasión, Obijuan ha permitido al profesor Juan Sebastián Cely poder impatirnos clase sobre proyectos reales en los que ha formado parte y así darnos una visión de lo que puede que nos encontremos en el mundo laboral.ES increible el hecho de conseguir construir un robot marino. ¡Están siendo unas clases muy interesantes!
  
+# Laboratorio 8
+## Miércoles 22 de noviembre
