@@ -42,6 +42,6 @@ Hemos aprendido acerca de estructuras mecánicas más complejas y sus conversion
 
 # Laboratorio puro 
 ## Lunes 30 de octubre
-Hemos tenido la clase completa para poder avanzar con el proyecto que tenemos que entregar a finales de diciembre. Puedes ver todo el avance en la [!wiki](https://github.com/Fasero11/Mecatronica-Proyecto/wiki) del proyecto.
+Hemos tenido la clase completa para poder avanzar con el proyecto que tenemos que entregar a finales de diciembre. Puedes ver todo el avance en la [wiki](https://github.com/Fasero11/Mecatronica-Proyecto/wiki) del proyecto.
 
  
