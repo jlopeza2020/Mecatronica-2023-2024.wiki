@@ -32,7 +32,7 @@ Hemos aprendido acerca de estructuras mecánicas más complejas y sus conversion
 
 # Sesión teoría 4
 ## Miércoles 18 de octubre
-Hemos aprendido acerca de estructuras mecánicas más complejas que en las sesiones anteriores.  
+Hemos aprendido acerca de las ruedas y sus configuraciones típicas.  
 
 # Laboratorio 5 
 ## Lunes 23 de octubre
