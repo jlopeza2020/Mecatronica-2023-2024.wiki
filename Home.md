@@ -5,18 +5,39 @@ En el apartado de code podrás encontrar algunos retos de las sesiones impartida
 ## Miércoles 20 de septiembre
 En el día de hoy hemos visto cómo empezar a hacer una wiki y cómo hacerla usando markdown.
 
+Algunas demostraciones y código lo podrás encontrar en la carpeta [L2](https://github.com/jlopeza2020/Mecatronica-2023-2024/tree/main/L2) y aquí: 
+<p align="center">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2/Logo_URJC.svg.png" width="30%" height="30%">
+</p>
 
 # Sesión 2 Teoría
 ## Lunes 25 de septiembre
 En el día de hoy  hemos aprendido acerca de la implementación de articulaciomes lineales y de rotación, tanto activas como pasivas. También, hemos conocido la terminología y sus aplicaciones: tornillos, topes, ...
-
+ 
 Respecto al proyecto, todavía seguimos buscando fijar el tema. 
 
 
 # Laboratorio 2 - bis
 ## Miércoles 25 de septiembre y lunes 2 de octubre
-En el día de hoy hemos aprendido a usar Inkspace y he realizado los retos que nos dejó copmo tarea.
+En el día de hoy hemos aprendido a usar Inkspace y he realizado los retos que nos dejó como tarea.
 
+Algunas demostraciones y código lo podrás encontrar en la carpeta [L2-bis](https://github.com/jlopeza2020/Mecatronica-2023-2024/tree/main/L2-bis) y aquí:
+
+<p align="center">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/dibujo-01.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/drawing.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/estrella.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/trebol-y-reto-6-nubes-cara.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-1-robot-rectangulos.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-11-guias-cadena-eslabones.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-12-pepper-calcado.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-2-cadena-eslabones.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-3-cadena-eslabones-transparentes.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-4-comecocos.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-5-6-guias-eslabon.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-5-mosaico.svg" width="30%" height="30%">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L2-bis/tuto-reto-7-tetris.svg" width="30%" height="30%">
+</p>
 
 # Laboratorio 3 
 ## Miércoles 4 de octubre 
@@ -24,11 +45,13 @@ En el día de hoy hemos aprendido la relación entre svg y el diseño 3D
 ## Lunes 9 de octubre 
 Hemos realizado la sesión completa de Laboratorio 3 y hemos aprendido operaciones geométricas con distintas figuras geométricas.
 
+Algunas demostraciones y código lo podrás encontrar en la carpeta [L3-L4](https://github.com/jlopeza2020/Mecatronica-2023-2024/tree/main/L3_L4).
 
 # Laboratorio 4
 ## Lunes 9 de octubre 
 Hemos aprendido a dibujar en svg y a importarlo en Freecad para su poterior manipulación.
 
+Algunas demostraciones y código lo podrás encontrar en la carpeta [L3-L4](https://github.com/jlopeza2020/Mecatronica-2023-2024/tree/main/L3_L4).
 
 # Sesión teoría 3
 ## Miércoles 11 y lunes 16 de octubre 
@@ -38,6 +61,7 @@ Hemos aprendido acerca de estructuras mecánicas más complejas y sus conversion
 ## Miércoles 18 de octubre
 Hemos aprendido acerca de las ruedas y sus configuraciones típicas.  
 
+Algunas demostraciones y código lo podrás encontrar en la carpeta [S4](https://github.com/jlopeza2020/Mecatronica-2023-2024/tree/main/S4).
 # Laboratorio 5 
 ## Lunes 23 de octubre
 Hoy nos han introducido el tema de las FPGA y nos han mostrado el entorno que vamos a usar.
