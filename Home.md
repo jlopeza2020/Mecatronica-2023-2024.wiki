@@ -65,6 +65,10 @@ Algunas demostraciones y código lo podrás encontrar en la carpeta [S4](https:/
 # Laboratorio 5 
 ## Lunes 23 de octubre
 Hoy nos han introducido el tema de las FPGA y nos han mostrado el entorno que vamos a usar.
+Aquí puedes ver una imagen del entorno: 
+<p align="center">
+   <img src="https://github.com/jlopeza2020/Mecatronica-2023-2024/blob/main/L5/Screenshot%20from%202023-12-22%2016-40-01.png" width="30%" height="30%">
+</p>
 
 # Laboratorio 6
 ## Miércoles 25 de octubre y Lunes 6 de noviembre
