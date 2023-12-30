@@ -74,6 +74,8 @@ Aquí puedes ver una imagen del entorno:
 ## Miércoles 25 de octubre y Lunes 6 de noviembre
 Segunda sesión de las FPGA en la que nos hemos convertido en domadores de bits.
 
+Algunas demostraciones y código lo podrás encontrar en la carpeta [L6](https://github.com/jlopeza2020/Mecatronica-2023-2024/tree/main/L6).
+
 # Laboratorio puro 
 ## Lunes 30 de octubre
 Hemos tenido la clase completa para poder avanzar con el proyecto que tenemos que entregar a finales de diciembre. Puedes ver todo el avance en la [wiki](https://github.com/Fasero11/Mecatronica-Proyecto/wiki) del proyecto.
