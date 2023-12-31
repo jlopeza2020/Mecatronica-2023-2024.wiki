@@ -83,7 +83,7 @@ Hemos tenido la clase completa para poder avanzar con el proyecto que tenemos qu
 # Laboratorio 7
 ## Miércoles 8 de noviembre 
 En el día de hoy hemos aprendido acerca de las señales y del tiempo usando las FPGA.
-
+Algunas demostraciones y código lo podrás encontrar en la carpeta [L7](https://github.com/jlopeza2020/Mecatronica-2023-2024/tree/main/L7).
 
 # Sesiones con el profesor Juan Sebastián Cely
 ## Lunes 13 de noviembre, Miercoles 15 de noviembre, Lunes 20 de noviembre y Lunes 27 de noviembre
@@ -92,3 +92,4 @@ En esta ocasión, Obijuan ha permitido al profesor Juan Sebastián Cely poder im
 # Laboratorio 8
 ## Miércoles 22 de noviembre
 En el último laboratorio conocimos las señales y el tiempo y ahora profundizaremos en el control digital de motores, concretamente usando PWM.
+Algunas demostraciones y código lo podrás encontrar en la carpeta [L8](https://github.com/jlopeza2020/Mecatronica-2023-2024/tree/main/L8).
